@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="app-shell contacts-shell" aria-label="Contacts screen">
+  <main id="contactsScreen" class="app-shell contacts-shell screen" aria-label="Contacts screen">
     <header class="contacts-topbar">
       <h1>Messages</h1>
       <button class="icon-button compose-button" aria-label="New message">&#9998;</button>
@@ -141,6 +141,78 @@
     </section>
   </main>
 
+  <main id="messageScreen" class="app-shell screen is-hidden" aria-label="Messaging screen">
+    <div id="connectionBanner" class="connection-banner">
+      <span class="connection-dot"></span>
+      No Internet Connection
+    </div>
+
+    <header class="topbar">
+      <button class="icon-button back-button" aria-label="Go back">←</button>
+
+      <div class="contact">
+        <div class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/linda.jpg" alt="" />
+        </div>
+        <div class="contact-copy">
+          <h1>Linda</h1>
+          <p>Last seen recently</p>
+        </div>
+      </div>
+
+      <button class="icon-button menu-button" aria-label="More options">⋮</button>
+    </header>
+
+    <section class="conversation" aria-live="polite">
+      <div class="day-label">Today</div>
+
+      <div id="messageRow" class="message-row is-hidden">
+        <div id="messageBubble" class="message-bubble">
+          <p id="sentMessage"></p>
+          <div class="message-meta">
+            <span id="messageTime">10:42 PM</span>
+            <span id="pendingIcon" class="status-icon" aria-label="Sending">
+              <svg class="icon-spinner" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/></svg>
+              <svg class="icon-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5.5L20 6"/></svg>
+              <svg class="icon-alert" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="7" x2="12" y2="13.5"/>
+                <circle class="icon-alert-dot" cx="12" cy="16.7" r="1.15"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div id="errorState" class="error-state" role="status">
+          <span class="warning-icon">!</span>
+          <span>Message not sent</span>
+        </div>
+      </div>
+    </section>
+
+    <form id="composer" class="composer">
+      <button type="button" class="add-button" aria-label="Add attachment">+</button>
+
+      <div class="input-wrap">
+        <textarea
+          id="messageInput"
+          rows="1"
+          autocomplete="off"
+          autocorrect="on"
+          spellcheck="true"
+          aria-label="Message"
+        >WE'VE BEEN KIDNAPPED IN OUR OWN HOUSE. CALL THE POLICE IMMEDIATELY!</textarea>
+      </div>
+
+      <button id="sendButton" class="send-button" type="submit">
+        <span class="send-icon">➤</span>
+        <span id="sendButtonText">Send Message</span>
+      </button>
+    </form>
+  </main>
+
+  <script src="screens.js"></script>
   <script src="contacts.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

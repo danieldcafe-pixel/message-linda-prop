@@ -49,6 +49,7 @@ function resetForRetake() {
   sendButtonText.textContent = "Send Message";
   input.disabled = false;
   input.value = CONFIG.defaultMessage;
+  autoResize();
   input.focus();
 }
 
@@ -123,7 +124,5 @@ document.addEventListener("keydown", (event) => {
 });
 
 backButton.addEventListener("click", () => {
-  window.location.href = "index.html";
+  showScreen("contactsScreen");
 });
-
-resetForRetake();
