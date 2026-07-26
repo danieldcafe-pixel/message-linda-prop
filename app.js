@@ -17,7 +17,6 @@ const errorState = document.getElementById("errorState");
 const sendButton = document.getElementById("sendButton");
 const sendButtonText = document.getElementById("sendButtonText");
 const backButton = document.querySelector(".back-button");
-const wifiIcon = document.getElementById("wifiIcon");
 const connectionBanner = document.getElementById("connectionBanner");
 
 let sequenceToken = 0;
@@ -45,7 +44,6 @@ function resetForRetake() {
   pendingIcon.className = "status-icon";
   pendingIcon.setAttribute("aria-label", "");
   connectionBanner.classList.remove("is-visible");
-  wifiIcon.classList.remove("is-offline");
   sendButton.classList.remove("is-sending", "is-error");
   sendButton.disabled = false;
   sendButtonText.textContent = "Send Message";
@@ -76,7 +74,6 @@ function runSequence(message) {
 
   window.setTimeout(() => {
     if (token !== sequenceToken) return;
-    wifiIcon.classList.add("is-offline");
     connectionBanner.classList.add("is-visible");
   }, CONFIG.connectionLossDelay);
 
