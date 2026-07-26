@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0f2136" />
+  <title>Messages</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell contacts-shell" aria-label="Contacts screen">
+    <div class="status-bar">
+      <span class="status-time">9:41</span>
+
+      <div class="status-icons">
+        <svg class="wifi-icon" viewBox="0 0 24 18" aria-hidden="true">
+          <path class="wifi-arc wifi-arc-3" d="M2.5 6.5a14.5 14.5 0 0 1 19 0" />
+          <path class="wifi-arc wifi-arc-2" d="M6 10.3a9.3 9.3 0 0 1 12 0" />
+          <path class="wifi-arc wifi-arc-1" d="M9.6 14a4.8 4.8 0 0 1 4.8 0" />
+          <circle class="wifi-dot" cx="12" cy="16.6" r="1.2" />
+        </svg>
+        <div class="battery-icon" aria-hidden="true">
+          <div class="battery-body"><div class="battery-fill"></div></div>
+          <div class="battery-tip"></div>
+        </div>
+      </div>
+    </div>
+
+    <header class="contacts-topbar">
+      <h1>Messages</h1>
+      <button class="icon-button compose-button" aria-label="New message">&#9998;</button>
+    </header>
+
+    <div class="search-bar">
+      <span class="search-icon" aria-hidden="true">&#8981;</span>
+      <input type="text" placeholder="Search" disabled />
+    </div>
+
+    <section class="contacts-list" aria-label="Contact list">
+      <button class="contact-row" data-contact="linda">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/linda.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Linda</span>
+            <span class="contact-row-time">Yesterday</span>
+          </span>
+          <span class="contact-row-preview">On my way home 🚗</span>
+        </span>
+      </button>
+
+      <div class="contact-row" data-contact="mom">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/mom.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Mom</span>
+            <span class="contact-row-time">9:10 AM</span>
+          </span>
+          <span class="contact-row-preview">Call me when you get a chance</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="david">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/david.webp" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">David · Work</span>
+            <span class="contact-row-time">8:47 AM</span>
+          </span>
+          <span class="contact-row-preview">Meeting moved to 3pm</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="emma">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/emma.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Emma Torres</span>
+            <span class="contact-row-time">Yesterday</span>
+          </span>
+          <span class="contact-row-preview">hahaha omg stop 😂</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="moshe">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/moshe.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Moshe</span>
+            <span class="contact-row-time">Thu</span>
+          </span>
+          <span class="contact-row-preview">Can we reschedule our call?</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="tobias">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/tobias.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Tobias Reyes</span>
+            <span class="contact-row-time">Sun</span>
+          </span>
+          <span class="contact-row-preview">Thanks for the ride yesterday!</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="daniel">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/daniel.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Daniel Prieto</span>
+            <span class="contact-row-time">11:52 AM</span>
+          </span>
+          <span class="contact-row-preview">📷 Photo</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="daniela">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/daniela.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Daniela Prieto</span>
+            <span class="contact-row-time">11:50 AM</span>
+          </span>
+          <span class="contact-row-preview">jajaja mira esta foto</span>
+        </span>
+      </div>
+
+      <div class="contact-row" data-contact="pizza">
+        <span class="avatar avatar-img" aria-hidden="true">
+          <img src="photos/pizza.jpg" alt="" />
+        </span>
+        <span class="contact-row-copy">
+          <span class="contact-row-top">
+            <span class="contact-row-name">Pizza Palace</span>
+            <span class="contact-row-time">Sat</span>
+          </span>
+          <span class="contact-row-preview">Your order has been delivered</span>
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <script src="contacts.js"></script>
+</body>
+</html>
