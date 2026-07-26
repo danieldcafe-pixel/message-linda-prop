@@ -126,7 +126,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 backButton.addEventListener("click", () => {
-  window.location.href = "contacts.html";
+  window.location.href = "index.html";
 });
 
 resetForRetake();
